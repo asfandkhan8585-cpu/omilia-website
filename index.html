@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omilia: voice dictation for Windows</title>
+  <meta name="description" content="Hold Alt, speak, let go. Omilia types your words into any Windows app. Speech is recognized on your own PC. Free and open source.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Omilia: voice dictation for Windows">
+  <meta property="og:description" content="Hold Alt, speak, let go. Speech is recognized on your own PC. Free and open source.">
+  <meta property="og:image" content="https://asfandkhan8585-cpu.github.io/omilia-website/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#demo">Skip to the demo</a>
+
+  <header class="hero">
+    <div class="watermark watermark-left" aria-hidden="true"></div>
+    <div class="watermark watermark-right" aria-hidden="true"></div>
+
+    <nav class="bar" aria-label="Main">
+      <a class="brand" href="./" aria-label="Omilia home">
+        <svg class="brand-ring" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+        <span>Omilia</span>
+      </a>
+      <a class="bar-link" href="https://github.com/asfandkhan8585-cpu/omilia">GitHub</a>
+    </nav>
+
+    <div class="hero-body">
+      <h1>Type with your voice, in&nbsp;any&nbsp;app.</h1>
+      <p class="lede">Hold Alt and talk. Omilia turns your speech into text on your own PC and types it where your cursor is.</p>
+      <div class="actions">
+        <a class="download" href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>
+          Download for Windows
+        </a>
+        <a class="secondary" href="https://github.com/asfandkhan8585-cpu/omilia">View source</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="demo-section" id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Hold Alt, speak, let go.</h2>
+
+      <figure class="demo" role="img" aria-label="Animation: the Alt key is held, the recording pill appears with a moving wave, the key is released and the spoken prompt is typed into Claude Code in a terminal and sent with Enter.">
+        <div class="screen" aria-hidden="true">
+          <div class="pill" data-state="hidden">
+            <span class="pill-layer pill-rec">
+              <span class="pill-dot"></span>
+              <canvas class="wave" width="64" height="24"></canvas>
+              <span class="pill-x">×</span>
+            </span>
+            <span class="pill-layer pill-work">
+              <span class="pill-spin"></span>
+              <span class="pill-label">Transcribing</span>
+              <span class="pill-x">×</span>
+            </span>
+          </div>
+
+          <div class="window term">
+            <div class="term-tabs">
+              <span class="term-tab">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4l4 4-4 4M8.5 12H13"/></svg>
+                PowerShell
+                <i>×</i>
+              </span>
+              <span class="term-plus">+</span>
+              <span class="window-controls"><i></i><i></i><i></i></span>
+            </div>
+            <div class="term-body">
+              <div class="cc-head">
+                <b>Claude Code</b>
+                <span>C:\dev\my-app</span>
+              </div>
+              <div class="cc-log"></div>
+              <div class="cc-input">
+                <span class="cc-caret-mark">&gt;</span>
+                <p class="field"><span class="typed"></span><span class="caret"></span></p>
+              </div>
+              <div class="cc-foot">
+                <span>? for shortcuts</span>
+                <span class="cc-enter">Enter to send</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="keys" aria-hidden="true">
+          <kbd class="key key-alt">Alt</kbd>
+          <kbd class="key key-enter">Enter</kbd>
+        </div>
+      </figure>
+    </section>
+
+    <section class="features" aria-labelledby="features-title">
+      <h2 id="features-title">Fast, private dictation that stays on your PC.</h2>
+
+      <div class="row">
+        <div class="row-text">
+          <h3>Switch models in one click</h3>
+          <p>Setup recommends Parakeet V3: fast, and it understands 25 European languages. Whisper, Qwen3-ASR, Canary and more are one click away, each rated for accuracy and speed in your languages.</p>
+          <p class="row-note">You only need one. Keep a few on disk and switch any time.</p>
+        </div>
+
+        <figure class="mapp" role="img" aria-label="Animation of Omilia's Models page: the selection moves from Parakeet V3 to Whisper to Qwen3-ASR, each loading in a moment.">
+          <div class="mapp-bar" aria-hidden="true">
+            <svg viewBox="0 0 128 128"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+            <b>Omilia</b>
+            <span class="window-controls"><i></i><i></i><i></i></span>
+          </div>
+          <div class="mapp-body" aria-hidden="true">
+            <nav class="mapp-nav">
+              <span>General</span>
+              <span>History</span>
+              <span class="is-on">Models</span>
+              <span>Advanced</span>
+              <span>About</span>
+            </nav>
+            <div class="mapp-main">
+              <p class="mapp-title">Models</p>
+              <p class="mapp-sec">On this computer</p>
+              <div class="mlist">
+                <div class="mrow" data-id="0"><span class="radio"></span><b>Parakeet V3</b><em>Recommended</em><span class="mstate"></span></div>
+                <div class="mrow" data-id="1"><span class="radio"></span><b>Whisper</b><span class="mstate"></span></div>
+                <div class="mrow" data-id="2"><span class="radio"></span><b>Qwen3-ASR</b><span class="mstate"></span></div>
+              </div>
+              <p class="mapp-sec">For your languages</p>
+              <div class="mlist">
+                <div class="mrow mrow-dl"><span class="radio"></span><b>Canary</b><span class="mbtn">Download and use</span></div>
+              </div>
+              <span class="mcursor"><svg viewBox="0 0 20 20"><path d="M4 2l12 9-5.5 1 3 6-2.4 1.1-3-6L4 17z"/></svg></span>
+            </div>
+          </div>
+        </figure>
+      </div>
+
+      <div class="row row-flip">
+        <div class="row-text">
+          <h3>Your voice never leaves your computer</h3>
+          <p>Speech is recognized on your PC after a one-time model download. No account and no cloud. It keeps working with the Wi-Fi off.</p>
+          <p class="row-note">Plain dictation never sends anything online.</p>
+        </div>
+
+        <figure class="offline" role="img" aria-label="Diagram: your voice goes from the microphone to Omilia on your PC and comes out as text. The internet is not used.">
+          <div class="off-net" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M9 23h14a5 5 0 0 0 .6-10A7 7 0 0 0 10 12a5.5 5.5 0 0 0-1 11z"/><path d="M5 5l22 22"/></svg>
+            Internet not needed
+          </div>
+          <div class="off-flow" aria-hidden="true">
+            <span class="off-node">
+              <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+              <small>Your voice</small>
+            </span>
+            <span class="off-wire"><i></i></span>
+            <span class="off-node off-pc">
+              <svg viewBox="0 0 128 128"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+              <small>Omilia on your PC</small>
+            </span>
+            <span class="off-wire"><i></i></span>
+            <span class="off-node">
+              <svg viewBox="0 0 24 24"><path d="M5 6h14M5 11h14M5 16h9"/></svg>
+              <small>Your text</small>
+            </span>
+          </div>
+          <div class="off-chips" aria-hidden="true">
+            <span>No account</span><span>No cloud</span><span>No uploads</span>
+          </div>
+        </figure>
+      </div>
+
+      <div class="grid">
+        <article class="feature">
+          <svg class="icon icon-bolt" viewBox="0 0 32 32" aria-hidden="true"><path d="M18 4 7 18h8l-1 10 11-14h-8z"/></svg>
+          <h3>Text as soon as you let go</h3>
+          <p>Omilia listens while you talk, so your words are ready the moment you release Alt.</p>
+        </article>
+        <article class="feature">
+          <svg class="icon icon-live" viewBox="0 0 32 32" aria-hidden="true"><path class="l1" d="M5 11h16"/><path class="l2" d="M5 17h22"/><path class="l3" d="M5 23h11"/></svg>
+          <h3>See your words while you speak</h3>
+          <p>A small overlay shows what was recognized as you go, so you can check before it is typed.</p>
+        </article>
+        <article class="feature">
+          <svg class="icon icon-key" viewBox="0 0 32 32" aria-hidden="true">
+            <rect class="key-base" x="5" y="9" width="22" height="17" rx="5"/>
+            <rect class="key-cap" x="5" y="6" width="22" height="17" rx="5"/>
+            <path class="key-mark" d="M12 15h8"/>
+          </svg>
+          <h3>Hold, or go hands-free</h3>
+          <p>Hold Alt for a quick note. Double-tap it to keep talking, press again to stop. Escape cancels.</p>
+        </article>
+        <article class="feature">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="4"/><path d="M9 13h6M9 19h14"/></svg>
+          <h3>Works in every app</h3>
+          <p>Email, chat, documents, your code editor. If it has a text box, Omilia can type into it.</p>
+        </article>
+        <article class="feature">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 25h5L25 11l-5-5L6 20z"/><path d="m17 9 5 5"/></svg>
+          <h3>Names spelled right</h3>
+          <p>Add your own words, like names and product terms, so they come out the way you write them.</p>
+        </article>
+        <article class="feature">
+          <svg class="icon icon-code" viewBox="0 0 32 32" aria-hidden="true">
+            <path class="code-l" d="M11 10 5 16l6 6"/>
+            <path class="code-r" d="m21 10 6 6-6 6"/>
+            <path class="code-s" d="m18 8-4 16"/>
+          </svg>
+          <h3>Free and open source</h3>
+          <p>MIT licensed, no sign-up. A 13.5&nbsp;MB installer that keeps itself up to date.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="faq-head">
+        <span class="faq-eyebrow">FAQ</span>
+        <h2 id="faq-title">Good questions.</h2>
+        <p>What people ask before they hold Alt for the first time.</p>
+        <a class="faq-card" href="https://github.com/asfandkhan8585-cpu/omilia/issues">
+          <svg viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+          <span>
+            <b>Still curious?</b>
+            Ask your question on GitHub.
+          </span>
+          <i aria-hidden="true">→</i>
+        </a>
+      </div>
+
+      <div class="faq-list">
+        <details name="faq">
+          <summary>Which apps does it work in?</summary>
+          <p>Any app with a text box: email, chat, documents, your code editor. Omilia types your words wherever your cursor is.</p>
+        </details>
+        <details name="faq">
+          <summary>Does my voice leave my computer?</summary>
+          <p>No. Speech is recognized on your PC after a one-time model download. There is no account and no cloud, and it keeps working with the Wi-Fi off.</p>
+        </details>
+        <details name="faq">
+          <summary>Is it really free?</summary>
+          <p>Yes. Omilia is open source under the MIT license, with no sign-up. You can read every line of it on GitHub.</p>
+        </details>
+        <details name="faq">
+          <summary>Which languages does it understand?</summary>
+          <p>Setup recommends Parakeet V3, which understands 25 European languages. Whisper, Qwen3-ASR, Canary and more are one click away, each rated for accuracy and speed in your languages.</p>
+        </details>
+        <details name="faq">
+          <summary>Do I have to hold Alt the whole time?</summary>
+          <p>Only for quick notes. Double-tap Alt to keep talking hands-free, and press it again to stop. Escape cancels.</p>
+        </details>
+        <details name="faq">
+          <summary>It keeps getting a name wrong. Can I fix that?</summary>
+          <p>Yes. Add your own words, like names and product terms, so they come out the way you write them.</p>
+        </details>
+        <details name="faq">
+          <summary>What do I need to run it?</summary>
+          <p>Windows 10 or 11, 64-bit. The installer is 13.5&nbsp;MB and keeps itself up to date. The speech model is a one-time download.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <svg class="cta-ring" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+      <h2 id="cta-title">Stop typing. Start talking.</h2>
+      <p>For Windows 10 and 11, 64-bit.</p>
+      <a class="download download-light" href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>
+        Download for Windows
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <a href="https://github.com/asfandkhan8585-cpu/omilia">Source on GitHub</a>
+      <a href="https://github.com/asfandkhan8585-cpu/omilia/blob/main/LICENSE">MIT License</a>
+      <span>© Omilia</span>
+    </div>
+    <div class="wordmark" aria-hidden="true">
+      <svg class="wordmark-o" viewBox="0 0 76 100"><ellipse cx="38" cy="50" rx="27" ry="39"/></svg><span>milia</span>
+    </div>
+  </footer>
+
+  <script src="demo.js" defer></script>
+</body>
+</html>

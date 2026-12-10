@@ -110,22 +110,63 @@ a {
   padding: 0 24px 72px;
 }
 
+/* Wordmark: the O is the logo ring, drawn as the first letter. */
 .brand {
   display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font: 700 19px/1 var(--font-display);
+  align-items: baseline;
+  font: 700 22px/1 var(--font-display);
   color: var(--blue);
   text-decoration: none;
   letter-spacing: -0.01em;
 }
 
 .brand-ring {
-  width: 26px;
-  height: 26px;
+  width: 0.7em;
+  height: 0.84em;
+  margin-right: 0.04em;
+  align-self: center;
   fill: none;
   stroke: currentColor;
-  stroke-width: 14;
+  stroke-width: 16;
+}
+
+/* Logo motion: the ring draws itself, the name slides in, then the O
+   "says" one syllable. On hover it keeps talking. */
+.nav .brand-ring {
+  overflow: visible;
+  stroke-linecap: round;
+  transform-origin: 50% 55%;
+  animation: ring-speak 640ms var(--glide) 1150ms both;
+}
+.nav .brand-ring ellipse {
+  stroke-dasharray: 1;
+  animation: ring-draw 1100ms var(--glide) 120ms both;
+}
+.nav .brand span {
+  display: inline-block;
+  animation: brand-in 800ms var(--glide) 520ms both;
+}
+.nav .brand:hover .brand-ring,
+.nav .brand:focus-visible .brand-ring {
+  animation: ring-talk 900ms ease-in-out infinite;
+}
+@keyframes ring-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes brand-in {
+  from { opacity: 0; transform: translateX(-8px); }
+}
+@keyframes ring-speak {
+  0%, 100% { transform: none; }
+  35% { transform: scale(1.08, 0.74); }
+  70% { transform: scale(0.97, 1.05); }
+}
+@keyframes ring-talk {
+  0%, 100% { transform: none; }
+  20% { transform: scale(1.06, 0.8); }
+  45% { transform: scale(0.98, 1.04); }
+  65% { transform: scale(1.04, 0.86); }
 }
 
 .hero-body {
@@ -2194,12 +2235,6 @@ a {
   }
   .faq-head {
     position: static;
-  }
-}
-
-@media (max-width: 420px) {
-  .brand span {
-    display: none;
   }
 }
 

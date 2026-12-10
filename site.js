@@ -42,6 +42,25 @@
     setBar();
   }
 
+  /* Download buttons start the installer directly. Their href is a known
+     version; swap in the newest release's installer when GitHub answers. */
+  var dls = document.querySelectorAll('a[href*="/releases/download/"]');
+  if (dls.length && window.fetch) {
+    fetch("https://api.github.com/repos/asfandkhan8585-cpu/omilia/releases/latest")
+      .then(function (r) {
+        return r.ok ? r.json() : null;
+      })
+      .then(function (rel) {
+        var exe = rel && (rel.assets || []).filter(function (a) {
+          return /_x64-setup\.exe$/.test(a.name);
+        })[0];
+        if (exe) dls.forEach(function (a) {
+          a.href = exe.browser_download_url;
+        });
+      })
+      .catch(function () {}); // offline or rate-limited: the built-in link still works
+  }
+
   if (!("IntersectionObserver" in window)) return;
 
   /* Manual: highlight the section you are reading in the side contents. */

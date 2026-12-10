@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Accurate Is Omilia? Speech-to-Text Benchmarks (WER)</title>
+  <meta name="description" content="Word error rates for Omilia&#x27;s offline speech-to-text models on FLEURS: Parakeet, Whisper, Canary, Qwen3-ASR. Plus tips for more accurate dictation.">
+  <link rel="canonical" href="https://asfandkhan8585-cpu.github.io/omilia-website/blog/speech-to-text-accuracy-benchmarks/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Omilia">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="How Accurate Is Omilia? Speech-to-Text Benchmarks (WER)">
+  <meta property="og:description" content="Word error rates for Omilia&#x27;s offline speech-to-text models on FLEURS: Parakeet, Whisper, Canary, Qwen3-ASR. Plus tips for more accurate dictation.">
+  <meta property="og:url" content="https://asfandkhan8585-cpu.github.io/omilia-website/blog/speech-to-text-accuracy-benchmarks/">
+  <meta property="og:image" content="https://asfandkhan8585-cpu.github.io/omilia-website/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Omilia: free, offline voice dictation for Windows">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta property="article:modified_time" content="2026-12-10">
+  <meta property="article:section" content="Accuracy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How Accurate Is Omilia? Speech-to-Text Benchmarks (WER)">
+  <meta name="twitter:description" content="Word error rates for Omilia&#x27;s offline speech-to-text models on FLEURS: Parakeet, Whisper, Canary, Qwen3-ASR. Plus tips for more accurate dictation.">
+  <meta name="twitter:image" content="https://asfandkhan8585-cpu.github.io/omilia-website/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="../../styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How accurate is Omilia? Speech model benchmarks", "description": "Word error rates for Omilia's offline speech-to-text models on FLEURS: Parakeet, Whisper, Canary, Qwen3-ASR. Plus tips for more accurate dictation.", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/speech-to-text-accuracy-benchmarks/", "mainEntityOfPage": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/speech-to-text-accuracy-benchmarks/", "image": "https://asfandkhan8585-cpu.github.io/omilia-website/og.png", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "en", "author": {"@type": "Organization", "name": "Omilia", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/"}, "publisher": {"@type": "Organization", "@id": "https://asfandkhan8585-cpu.github.io/omilia-website/#org", "name": "Omilia", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/", "logo": "https://asfandkhan8585-cpu.github.io/omilia-website/apple-touch-icon.png", "sameAs": ["https://github.com/asfandkhan8585-cpu/omilia"]}, "isPartOf": {"@type": "Blog", "@id": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/#blog"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/"}, {"@type": "ListItem", "position": 3, "name": "How accurate is Omilia? Speech model benchmarks", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/speech-to-text-accuracy-benchmarks/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate is Omilia?", "acceptedAnswer": {"@type": "Answer", "text": "Depends on the model. Default Parakeet V3: ~95% of English words right on FLEURS. Best: Qwen3-ASR 1.7B, ~97%."}}, {"@type": "Question", "name": "Most accurate model for English?", "acceptedAnswer": {"@type": "Answer", "text": "Qwen3-ASR 1.7B (3.2% WER), but slow on CPU. Best balance: Parakeet Unified English (4.0%)."}}, {"@type": "Question", "name": "Is offline recognition accurate enough?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Local models hit 4–5% WER on standard English benchmarks."}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <nav class="nav-in" aria-label="Main">
+      <a class="brand" href="../../" aria-label="Omilia home">
+        <svg class="brand-ring" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+        <span>Omilia</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../blog/" aria-current="page">Blog</a></li>
+        <li><a href="../../manual/">Manual</a></li>
+        <li><a class="nav-gh" href="https://github.com/asfandkhan8585-cpu/omilia">GitHub</a></li>
+        <li><a class="nav-cta" href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="progress" aria-hidden="true"></div>
+
+  <main id="main">
+    <article>
+      <header class="article-head">
+        <ol class="crumbs">
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../blog/">Blog</a></li>
+          <li aria-current="page">Accuracy</li>
+        </ol>
+        <h1 data-split>How accurate is Omilia? <em>Benchmarks for every model.</em></h1>
+        <p class="lede">You pick the model. Here's how each one scores on the same public test.</p>
+        <p class="byline"><span>By the Omilia team</span><time datetime="2026-12-10">December 10, 2026</time><span>3 min read</span></p>
+      </header>
+
+      <div class="prose">
+      <ul class="key-points">
+        <li><strong>~95%</strong> English words right: Parakeet V3 (default)</li>
+        <li><strong>~96%</strong> at 14× real time: Parakeet Unified English</li>
+        <li><strong>~97%</strong> best overall: Qwen3-ASR 1.7B (slower)</li>
+      </ul>
+
+      <h2 id="wer">Word error rate, in short</h2>
+      <ul>
+        <li>Wrong + missing + extra words ÷ words spoken</li>
+        <li>Lower is better</li>
+        <li>5% WER ≈ 95 of 100 words right</li>
+        <li>Test set: <strong>FLEURS</strong>, read speech, 100+ languages</li>
+        <li>Same audio for every model: fair comparison</li>
+      </ul>
+
+      <h2 id="english">English accuracy by model</h2>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Model</th><th scope="col">WER</th><th scope="col">Words right</th><th scope="col">CPU speed</th><th scope="col">Size</th></tr></thead>
+<tbody>
+<tr><th scope="row">Qwen3-ASR 1.7B</th><td>3.2%</td><td>~97%</td><td>2.5×</td><td>2.2 GB</td></tr>
+<tr><th scope="row">Parakeet Unified English</th><td>4.0%</td><td>~96%</td><td>14.0×</td><td>731 MB</td></tr>
+<tr><th scope="row">Whisper Large v3</th><td>4.0%</td><td>~96%</td><td>0.97×</td><td>1.7 GB</td></tr>
+<tr><th scope="row">Parakeet TDT 0.6B v2</th><td>4.1%</td><td>~96%</td><td>14.3×</td><td>729 MB</td></tr>
+<tr><th scope="row">Qwen3-ASR 0.6B</th><td>4.2%</td><td>~96%</td><td>5.3×</td><td>850 MB</td></tr>
+<tr><th scope="row">Parakeet Ultra</th><td>4.3%</td><td>~96%</td><td>13.3×</td><td>740 MB</td></tr>
+<tr><th scope="row">Whisper Large v3 Turbo</th><td>4.4%</td><td>~96%</td><td>1.4×</td><td>886 MB</td></tr>
+<tr><th scope="row">Canary 1B v2</th><td>4.5%</td><td>~96%</td><td>8.3×</td><td>1.1 GB</td></tr>
+<tr><th scope="row">Whisper Medium</th><td>4.6%</td><td>~95%</td><td>1.9×</td><td>831 MB</td></tr>
+<tr><th scope="row">Parakeet TDT 0.6B v3 <em>(default)</em></th><td>4.8%</td><td>~95%</td><td>13.7×</td><td>739 MB</td></tr>
+<tr><th scope="row">Canary 180M Flash</th><td>6.0%</td><td>~94%</td><td>21.7×</td><td>218 MB</td></tr>
+<tr><th scope="row">Parakeet TDT-CTC 110M</th><td>6.1%</td><td>~94%</td><td>50.0×</td><td>135 MB</td></tr>
+<tr><th scope="row">Whisper Small</th><td>6.5%</td><td>~94%</td><td>5.9×</td><td>269 MB</td></tr>
+</tbody></table></div>
+      <ul>
+        <li>Speed: × real time, AMD Ryzen 4750U laptop, no GPU</li>
+        <li>Most accurate = slowest (Whisper Large v3 ≈ 1×)</li>
+        <li>Sweet spot: Parakeet. Within 1 point of the best, 13–14× real time</li>
+      </ul>
+
+      <h2 id="languages">Other languages</h2>
+      <h3>Parakeet V3 (25 European languages)</h3>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Language</th><th scope="col">WER</th></tr></thead>
+<tbody>
+<tr><th scope="row">Italian</th><td>3.0%</td></tr>
+<tr><th scope="row">Spanish</th><td>3.7%</td></tr>
+<tr><th scope="row">English</th><td>4.8%</td></tr>
+<tr><th scope="row">German</th><td>5.2%</td></tr>
+<tr><th scope="row">French</th><td>5.3%</td></tr>
+<tr><th scope="row">Dutch</th><td>7.7%</td></tr>
+</tbody></table></div>
+      <h3>Best model per language</h3>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Language</th><th scope="col">Model</th></tr></thead>
+<tbody>
+<tr><th scope="row">Chinese, Cantonese, Asian</th><td>Qwen3-ASR</td></tr>
+<tr><th scope="row">Japanese, Thai, Indonesian, Malay</th><td>Fun-ASR Nano Multilingual</td></tr>
+<tr><th scope="row">Greek, Polish</th><td>Cohere Transcribe</td></tr>
+<tr><th scope="row">Arabic</th><td>Cohere Transcribe Arabic</td></tr>
+<tr><th scope="row">Russian</th><td>GigaAM v3</td></tr>
+<tr><th scope="row">Anything else</th><td>Whisper (~100 languages)</td></tr>
+</tbody></table></div>
+
+      <h2 id="real-world">Real-world accuracy features</h2>
+      <h3>Custom words</h3>
+      <ul>
+        <li>Names, products, jargon</li>
+        <li><strong>Advanced → Custom Words</strong></li>
+      </ul>
+      <h3>Intelligent Cleanup &amp; Backtrack</h3>
+      <ul>
+        <li>Removes "um", "uh"</li>
+        <li>Fixes spacing and capital "I"</li>
+        <li>"Send it to John, no wait, Sarah" → "Send it to Sarah."</li>
+        <li>Offline, under 1&nbsp;ms</li>
+        <li>Never rewrites sentences</li>
+      </ul>
+      <h3>Silence guard</h3>
+      <ul>
+        <li>No invented "Thank you." in silence</li>
+        <li>Voice detector checks for real speech first</li>
+        <li>Silent recording → no text</li>
+      </ul>
+      <h3>Mic dropout warning</h3>
+      <ul>
+        <li>Text still pasted</li>
+        <li>Warning that words may be missing</li>
+      </ul>
+
+      <h2 id="tips">Tips</h2>
+      <ol class="steps">
+        <li>Pick a model rated well for your language</li>
+        <li>Normal pace, close to the mic</li>
+        <li>Headset beats laptop mic in noise</li>
+        <li>Missing words? Turn off Windows <strong>Audio enhancements</strong></li>
+        <li>Add hard names to Custom Words</li>
+      </ol>
+
+      <h2 id="faq">Quick answers</h2>
+      <h3>How accurate is Omilia?</h3>
+      <p>Depends on the model. Default Parakeet V3: ~95% of English words right on FLEURS. Best: Qwen3-ASR 1.7B, ~97%.</p>
+      <h3>Most accurate model for English?</h3>
+      <p>Qwen3-ASR 1.7B (3.2% WER), but slow on CPU. Best balance: Parakeet Unified English (4.0%).</p>
+      <h3>Is offline recognition accurate enough?</h3>
+      <p>Yes. Local models hit 4–5% WER on standard English benchmarks.</p>
+
+      <aside class="end-cta" aria-label="Download Omilia">
+        <h2>Try it on your own voice.</h2>
+        <p>Free · Windows 10 and 11 · Works offline</p>
+        <a class="download download-light" href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>Download for Windows</a>
+      </aside>
+      </div>
+    </article>
+
+    <section class="related" aria-labelledby="more-title">
+      <h2 id="more-title">Keep reading</h2>
+      <ul class="posts">
+        <li data-reveal>
+          <article class="post-card">
+            <span class="tag">Comparison</span>
+            <h3><a href="../../blog/omilia-vs-wispr-flow/">Omilia vs Wispr Flow: a free, offline alternative</a></h3>
+            <p>Price, privacy, offline use, speed, accuracy. Plus other transcription tools.</p>
+            <span class="meta"><time datetime="2026-12-10">December 10, 2026</time></span>
+          </article>
+        </li>
+        <li data-reveal>
+          <article class="post-card">
+            <span class="tag">Speed</span>
+            <h3><a href="../../blog/offline-dictation-speed/">How fast is Omilia? Text in under half a second</a></h3>
+            <p>Release-to-text timings and model speeds on a laptop CPU.</p>
+            <span class="meta"><time datetime="2026-12-10">December 10, 2026</time></span>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <a href="../../blog/">Blog</a>
+      <a href="../../manual/">Instruction manual</a>
+      <a href="../../blog/omilia-vs-wispr-flow/">Omilia vs Wispr Flow</a>
+      <a href="https://github.com/asfandkhan8585-cpu/omilia">Source on GitHub</a>
+      <a href="https://github.com/asfandkhan8585-cpu/omilia/blob/main/LICENSE">MIT License</a>
+      <span>© 2026 Omilia</span>
+    </div>
+    <div class="wordmark" aria-hidden="true">
+      <svg class="wordmark-o" viewBox="0 0 76 100"><ellipse cx="38" cy="50" rx="27" ry="39"/></svg><span>milia</span>
+    </div>
+  </footer>
+
+  <script src="../../site.js" defer></script>
+</body>
+</html>

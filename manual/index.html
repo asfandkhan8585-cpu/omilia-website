@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omilia Instruction Manual: Setup, Shortcuts and Tips</title>
+  <meta name="description" content="The Omilia guide: install, setup, shortcuts, recording modes, speech models, paste settings, custom words and troubleshooting.">
+  <link rel="canonical" href="https://asfandkhan8585-cpu.github.io/omilia-website/manual/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Omilia">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Omilia Instruction Manual: Setup, Shortcuts and Tips">
+  <meta property="og:description" content="The Omilia guide: install, setup, shortcuts, recording modes, speech models, paste settings, custom words and troubleshooting.">
+  <meta property="og:url" content="https://asfandkhan8585-cpu.github.io/omilia-website/manual/">
+  <meta property="og:image" content="https://asfandkhan8585-cpu.github.io/omilia-website/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Omilia: free, offline voice dictation for Windows">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Omilia Instruction Manual: Setup, Shortcuts and Tips">
+  <meta name="twitter:description" content="The Omilia guide: install, setup, shortcuts, recording modes, speech models, paste settings, custom words and troubleshooting.">
+  <meta name="twitter:image" content="https://asfandkhan8585-cpu.github.io/omilia-website/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Omilia instruction manual", "description": "How to install Omilia, set it up, dictate into any Windows app, manage speech models and fix common problems.", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/manual/", "image": "https://asfandkhan8585-cpu.github.io/omilia-website/og.png", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "en", "author": {"@type": "Organization", "name": "Omilia", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/"}, "publisher": {"@type": "Organization", "@id": "https://asfandkhan8585-cpu.github.io/omilia-website/#org", "name": "Omilia", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/", "logo": "https://asfandkhan8585-cpu.github.io/omilia-website/apple-touch-icon.png", "sameAs": ["https://github.com/asfandkhan8585-cpu/omilia"]}, "about": {"@type": "SoftwareApplication", "name": "Omilia", "operatingSystem": "Windows 10, Windows 11"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/"}, {"@type": "ListItem", "position": 2, "name": "Instruction manual", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/manual/"}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <nav class="nav-in" aria-label="Main">
+      <a class="brand" href="../" aria-label="Omilia home">
+        <svg class="brand-ring" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+        <span>Omilia</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../blog/">Blog</a></li>
+        <li><a href="../manual/" aria-current="page">Manual</a></li>
+        <li><a class="nav-gh" href="https://github.com/asfandkhan8585-cpu/omilia">GitHub</a></li>
+        <li><a class="nav-cta" href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="progress" aria-hidden="true"></div>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="watermark watermark-right" aria-hidden="true"></div>
+      <ol class="crumbs"><li><a href="../">Home</a></li><li aria-current="page">Manual</li></ol>
+      <h1 data-split>The Omilia <em>instruction manual.</em></h1>
+      <p class="lede">New here? <a href="#install">Install</a> → <a href="#first-dictation">First dictation</a>.</p>
+    </header>
+
+    <div class="manual">
+      <nav class="toc" aria-label="Manual contents">
+        <p>Contents</p>
+        <ol>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#setup">First setup</a></li>
+          <li><a href="#window">The app window</a></li>
+          <li><a href="#first-dictation">First dictation</a></li>
+          <li><a href="#shortcut">Shortcut and modes</a></li>
+          <li><a href="#microphone">Microphone</a></li>
+          <li><a href="#overlay">Live overlay</a></li>
+          <li><a href="#models">Speech models</a></li>
+          <li><a href="#paste">Paste and clipboard</a></li>
+          <li><a href="#history">History and files</a></li>
+          <li><a href="#cleanup">Custom words and cleanup</a></li>
+          <li><a href="#startup">Startup and quitting</a></li>
+          <li><a href="#api-keys">API keys</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+          <li><a href="#quick-reference">Quick reference</a></li>
+        </ol>
+      </nav>
+      <article class="prose">
+      <h2 id="install">Install</h2>
+      <ol class="steps">
+        <li>Download <code>Omilia_x.y.z_x64-setup.exe</code> from the <a href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest">latest release</a> (13.5&nbsp;MB)</li>
+        <li>Run it</li>
+        <li>"Windows protected your PC"? <strong>More info → Run anyway</strong></li>
+        <li>Omilia opens. Updates install automatically</li>
+      </ol>
+      <ul>
+        <li>Requires Windows 10 or 11, 64-bit</li>
+        <li>App and speech model are separate downloads</li>
+      </ul>
+      <h2 id="setup">First setup</h2>
+      <h3>Languages</h3>
+      <ol class="steps">
+        <li>Pick the languages you'll dictate in</li>
+        <li>Optional: change interface language</li>
+        <li><strong>Continue</strong></li>
+      </ol>
+      <h3>Microphone access</h3>
+      <ul>
+        <li>Follow the on-screen steps</li>
+        <li>Blocked? <strong>Windows Settings → Privacy &amp; security → Microphone</strong></li>
+        <li>Allow access for desktop apps</li>
+        <li>Mic connected and unmuted</li>
+      </ul>
+      <h3>Speech model</h3>
+      <ol class="steps">
+        <li>Unsure? Take the recommended one (usually <strong>Parakeet V3</strong>)</li>
+        <li>Click the card → <strong>Download</strong></li>
+        <li>Wait for <em>ready</em></li>
+      </ol>
+      <ul>
+        <li>You only need one model</li>
+        <li><strong>Show all models</strong> for more</li>
+        <li>Cards show size, languages, speed, accuracy</li>
+      </ul>
+      <h3>Practise and finish</h3>
+      <ol class="steps">
+        <li>Try the practice area</li>
+        <li>Wrong mic? Change it there</li>
+        <li>Choose start-at-login</li>
+        <li><strong>Done</strong></li>
+      </ol>
+      <h2 id="window">The app window</h2>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Section</th><th scope="col">Use it for</th></tr></thead>
+<tbody>
+<tr><th scope="row">General</th><td>Shortcuts, recording mode, languages, mic, sounds</td></tr>
+<tr><th scope="row">Models</th><td>Download, select, remove models</td></tr>
+<tr><th scope="row">History</th><td>Past transcripts, re-transcribe, transcribe files</td></tr>
+<tr><th scope="row">Advanced</th><td>Overlay, paste, clipboard, startup, custom words, cleanup</td></tr>
+<tr><th scope="row">About</th><td>Version, language, theme, log location</td></tr>
+<tr><th scope="row">Post Process</th><td>Optional AI text processing (hidden by default)</td></tr>
+</tbody></table></div>
+      <ul>
+        <li>Hidden window? Open it from the tray icon</li>
+        <li>Settings save instantly</li>
+        <li>Reset arrow = back to default</li>
+      </ul>
+      <h2 id="first-dictation">First dictation</h2>
+      <h3>Recommended first settings</h3>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Setting</th><th scope="col">Value</th></tr></thead>
+<tbody>
+<tr><th scope="row">Shortcut Behavior</th><td>Hold</td></tr>
+<tr><th scope="row">Overlay</th><td>Live</td></tr>
+<tr><th scope="row">Paste Method</th><td>Clipboard (Ctrl+V)</td></tr>
+<tr><th scope="row">Auto Submit</th><td>Off</td></tr>
+</tbody></table></div>
+      <h3>Try it</h3>
+      <ol class="steps">
+        <li>Open Notepad, click in it</li>
+        <li>Hold <kbd>Ctrl</kbd> + <kbd>Space</kbd></li>
+        <li>Say: <em>"Please save the document before closing the window."</em></li>
+        <li>Let go</li>
+        <li>Text appears at the cursor</li>
+      </ol>
+      <ul>
+        <li>Overlay = preview. Only final text is pasted</li>
+        <li>Keep the target window focused until text appears</li>
+        <li>Works in any text field</li>
+      </ul>
+      <h3>Cancel</h3>
+      <ul>
+        <li><kbd>Escape</kbd> or the overlay's ✕</li>
+        <li>Nothing pasted</li>
+        <li>Already pasted? Use the app's Undo</li>
+      </ul>
+      <h2 id="shortcut">Shortcut and modes</h2>
+      <h3>Change the shortcut</h3>
+      <ol class="steps">
+        <li><strong>General → Transcribe Shortcut</strong></li>
+        <li>Click the keys shown</li>
+        <li>Press the new combination</li>
+        <li>Test it</li>
+      </ol>
+      <ul>
+        <li>Default: <kbd>Ctrl</kbd> + <kbd>Space</kbd></li>
+        <li>Clash with another app? Pick another</li>
+        <li>Abandon editing: click elsewhere</li>
+      </ul>
+      <h3>Recording modes</h3>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Mode</th><th scope="col">How it works</th></tr></thead>
+<tbody>
+<tr><th scope="row">Hold</th><td>Hold to talk, release to insert</td></tr>
+<tr><th scope="row">Toggle</th><td>Press to start, press to stop</td></tr>
+<tr><th scope="row">Auto</th><td>Hold to talk, or tap for hands-free</td></tr>
+</tbody></table></div>
+      <ul>
+        <li><strong>Double-tap</strong> in any mode = hands-free</li>
+        <li>Press once more to stop</li>
+      </ul>
+      <h2 id="microphone">Microphone</h2>
+      <ol class="steps">
+        <li><strong>General → Sound → Microphone</strong></li>
+        <li>Pick your actual mic (e.g. headset)</li>
+        <li>Check mute switch and Windows input level</li>
+        <li>Test with a short dictation</li>
+      </ol>
+      <ul>
+        <li>Audio interface: <strong>Input Channel</strong> or <strong>Average all channels</strong></li>
+        <li>New mic plugged in? Reopen the list</li>
+        <li>Audio Feedback, Output Device, Volume = start/stop sounds only</li>
+      </ul>
+      <h3>First word cut off?</h3>
+      <ol class="steps">
+        <li><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd> in the Omilia window</li>
+        <li>Open <strong>Debug</strong></li>
+        <li>Turn on <strong>Always-On Microphone</strong></li>
+      </ol>
+      <ul>
+        <li>Instant start</li>
+        <li>Windows shows mic in use while Omilia runs</li>
+        <li>Idle audio: max 1 s in memory, never saved</li>
+      </ul>
+      <h2 id="overlay">Live overlay</h2>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Overlay</th><th scope="col">Shows</th></tr></thead>
+<tbody>
+<tr><th scope="row">Live</th><td>Words as you speak</td></tr>
+<tr><th scope="row">Minimal</th><td>Small recording pill</td></tr>
+<tr><th scope="row">None</th><td>Hidden</td></tr>
+</tbody></table></div>
+      <ul>
+        <li><strong>Overlay Position</strong>: Top or Bottom</li>
+        <li><strong>Overlay Appearance</strong>: Glass or Transparent</li>
+      </ul>
+      <p class="callout"><strong>Qwen3-ASR:</strong> no live words. Transcribes after release.</p>
+      <h2 id="models">Speech models</h2>
+      <h3>Switch model</h3>
+      <ol class="steps">
+        <li>Finish any recording</li>
+        <li><strong>Models → On this computer</strong></li>
+        <li>Click a model, wait for it to load</li>
+      </ol>
+      <h3>Download a model</h3>
+      <ol class="steps">
+        <li><strong>Models → For your languages</strong> (or search)</li>
+        <li>Check languages and size</li>
+        <li><strong>Download and use</strong></li>
+      </ol>
+      <h3>Remove a model</h3>
+      <ol class="steps">
+        <li>Delete control on the model</li>
+        <li>Confirm</li>
+        <li>Removed the active one? Select another</li>
+      </ol>
+      <ul>
+        <li>Internet only for downloads</li>
+        <li>Recognition is offline, no API key</li>
+        <li>Failed download? Retry. Partial files never used</li>
+      </ul>
+      <p>Which model? <a href="../blog/speech-to-text-accuracy-benchmarks/">Accuracy</a> · <a href="../blog/offline-dictation-speed/">Speed</a></p>
+      <h2 id="paste">Paste and clipboard</h2>
+      <h3>Paste Method</h3>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Option</th><th scope="col">What it does</th></tr></thead>
+<tbody>
+<tr><th scope="row">Clipboard (Ctrl+V)</th><td>Default. Works almost everywhere</td></tr>
+<tr><th scope="row">Ctrl+Shift+V / Shift+Insert</th><td>For apps that need other paste keys</td></tr>
+<tr><th scope="row">Direct</th><td>Simulated typing. For apps that block paste</td></tr>
+<tr><th scope="row">None</th><td>No insert. Get text from History</td></tr>
+</tbody></table></div>
+      <h3>Clipboard Handling</h3>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Option</th><th scope="col">What it does</th></tr></thead>
+<tbody>
+<tr><th scope="row">Don't Modify Clipboard</th><td>Restores what you had copied</td></tr>
+<tr><th scope="row">Copy to Clipboard</th><td>Leaves the transcript copied</td></tr>
+</tbody></table></div>
+      <h3>Auto Submit</h3>
+      <ul>
+        <li>Off by default</li>
+        <li>On = presses <kbd>Enter</kbd> or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> after inserting</li>
+        <li>Sends messages in chat apps</li>
+      </ul>
+      <h2 id="history">History and files</h2>
+      <ul>
+        <li>Read, copy, save, delete past transcripts</li>
+        <li><strong>Re-transcribe</strong> with another model</li>
+        <li>Tray → <strong>Copy Last Transcript</strong></li>
+      </ul>
+      <h3>Transcribe an audio or video file</h3>
+      <ol class="steps">
+        <li><strong>History → Transcribe File</strong> (or drag a file in)</li>
+        <li>Pick the file</li>
+        <li>Copy the text from the new entry</li>
+      </ol>
+      <ul>
+        <li><strong>History Limit</strong> and <strong>Recording Retention</strong> in Advanced</li>
+        <li>Deleted audio = can't re-transcribe</li>
+      </ul>
+      <h2 id="cleanup">Custom words and cleanup</h2>
+      <h3>Custom words</h3>
+      <ol class="steps">
+        <li><strong>Advanced → Custom Words</strong></li>
+        <li>Type a name or term</li>
+        <li><strong>Add</strong></li>
+        <li>Test it</li>
+      </ol>
+      <h3>Intelligent Cleanup &amp; Backtrack</h3>
+      <ul>
+        <li>Removes filler words</li>
+        <li>Fixes punctuation spacing and capitals</li>
+        <li><em>"Monday, no actually Tuesday"</em> → "Tuesday"</li>
+        <li><em>"Send it to John no wait Sarah."</em> → "Send it to Sarah."</li>
+        <li>Offline. Final text only</li>
+        <li>Leaves code, URLs, emails, quotes alone</li>
+        <li>Unsure? Keeps your words</li>
+      </ul>
+      <ul>
+        <li><strong>Append Trailing Space</strong>: space after each result</li>
+      </ul>
+      <h2 id="startup">Startup and quitting</h2>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Setting</th><th scope="col">Does</th></tr></thead>
+<tbody>
+<tr><th scope="row">Launch on Startup</th><td>Start at login</td></tr>
+<tr><th scope="row">Start Hidden</th><td>Start in the tray</td></tr>
+<tr><th scope="row">Show Tray Icon</th><td>Show/hide tray icon</td></tr>
+<tr><th scope="row">About → Theme</th><td>Light or dark</td></tr>
+</tbody></table></div>
+      <p class="callout callout-warn"><strong>Minimize</strong> to keep dictating. <strong>Close</strong> or tray <strong>Quit</strong> = Omilia fully exits.</p>
+      <h3>Command line</h3>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Command</th><th scope="col">Does</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>omilia --toggle-transcription</code></th><td>Start/stop recording</td></tr>
+<tr><th scope="row"><code>omilia --cancel</code></th><td>Cancel recording</td></tr>
+<tr><th scope="row"><code>omilia --start-hidden</code></th><td>Start without window</td></tr>
+<tr><th scope="row"><code>omilia --no-tray</code></th><td>Start without tray icon</td></tr>
+<tr><th scope="row"><code>omilia --help</code></th><td>All options</td></tr>
+<tr><th scope="row"><code>OMILIA_DISABLE_UPDATER=1</code></th><td>Turn off update checks</td></tr>
+</tbody></table></div>
+      <h2 id="api-keys">API keys</h2>
+      <ul>
+        <li><strong>Not needed</strong> for dictation</li>
+        <li>Only for optional <strong>Post Process</strong> (AI rewriting)</li>
+        <li>Sends text, never audio, to the provider you pick</li>
+        <li>Enable: experimental options in <strong>Advanced</strong></li>
+        <li>Leave off for fully offline use</li>
+      </ul>
+      <h2 id="troubleshooting">Troubleshooting</h2>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Problem</th><th scope="col">Fix</th></tr></thead>
+<tbody>
+<tr><th scope="row">Shortcut does nothing</th><td>Check Omilia is running (tray). Try a different shortcut</td></tr>
+<tr><th scope="row">Doesn't hear me</th><td>Mute switch · right mic in General → Sound · Windows mic permission · input level</td></tr>
+<tr><th scope="row">Text in History, not in app</th><td>Click the field first · Paste Method not None · try Notepad · try another paste method</td></tr>
+<tr><th scope="row">Text in wrong place</th><td>Undo there · click the right field · don't switch windows until done</td></tr>
+<tr><th scope="row">Words missing in long takes</th><td>Sound settings → your mic → Audio enhancements: Off</td></tr>
+<tr><th scope="row">Slow or inaccurate</th><td>Wait for model to load · check language and mic · less noise · try another model</td></tr>
+<tr><th scope="row">Model download stops</th><td>Check connection and disk space · Retry</td></tr>
+</tbody></table></div>
+      <h3>Still stuck?</h3>
+      <ol class="steps">
+        <li><a href="https://github.com/asfandkhan8585-cpu/omilia/issues">Open a GitHub issue</a></li>
+        <li>Attach <code>omilia.log</code> from <code>%LOCALAPPDATA%\io.github.asfandkhan8585-cpu.omilia\logs</code></li>
+      </ol>
+      <h2 id="quick-reference">Quick reference</h2>
+      <ol class="steps">
+        <li>Start Omilia, wait for <em>ready</em></li>
+        <li>Click where you want text</li>
+        <li>Hold <kbd>Ctrl</kbd> + <kbd>Space</kbd> and speak (double-tap = hands-free)</li>
+        <li>Let go. <kbd>Escape</kbd> cancels</li>
+        <li>Review the text</li>
+        <li>History has every result</li>
+        <li>Tray → <strong>Quit</strong> to exit</li>
+      </ol>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <a href="../blog/">Blog</a>
+      <a href="../manual/">Instruction manual</a>
+      <a href="../blog/omilia-vs-wispr-flow/">Omilia vs Wispr Flow</a>
+      <a href="https://github.com/asfandkhan8585-cpu/omilia">Source on GitHub</a>
+      <a href="https://github.com/asfandkhan8585-cpu/omilia/blob/main/LICENSE">MIT License</a>
+      <span>© 2026 Omilia</span>
+    </div>
+    <div class="wordmark" aria-hidden="true">
+      <svg class="wordmark-o" viewBox="0 0 76 100"><ellipse cx="38" cy="50" rx="27" ry="39"/></svg><span>milia</span>
+    </div>
+  </footer>
+
+  <script src="../site.js" defer></script>
+</body>
+</html>

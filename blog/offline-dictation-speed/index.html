@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Fast Is Omilia? Offline Speech to Text in Under 0.5 s</title>
+  <meta name="description" content="Omilia types your words about 0.5 s after you let go, even after a minute of talking. Offline speech-to-text benchmarks on a laptop CPU.">
+  <link rel="canonical" href="https://asfandkhan8585-cpu.github.io/omilia-website/blog/offline-dictation-speed/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Omilia">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="How Fast Is Omilia? Offline Speech to Text in Under 0.5 s">
+  <meta property="og:description" content="Omilia types your words about 0.5 s after you let go, even after a minute of talking. Offline speech-to-text benchmarks on a laptop CPU.">
+  <meta property="og:url" content="https://asfandkhan8585-cpu.github.io/omilia-website/blog/offline-dictation-speed/">
+  <meta property="og:image" content="https://asfandkhan8585-cpu.github.io/omilia-website/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Omilia: free, offline voice dictation for Windows">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta property="article:modified_time" content="2026-12-10">
+  <meta property="article:section" content="Speed">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How Fast Is Omilia? Offline Speech to Text in Under 0.5 s">
+  <meta name="twitter:description" content="Omilia types your words about 0.5 s after you let go, even after a minute of talking. Offline speech-to-text benchmarks on a laptop CPU.">
+  <meta name="twitter:image" content="https://asfandkhan8585-cpu.github.io/omilia-website/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="../../styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How fast is Omilia? Text in under half a second", "description": "Omilia types your words about 0.5 s after you let go, even after a minute of talking. Offline speech-to-text benchmarks on a laptop CPU.", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/offline-dictation-speed/", "mainEntityOfPage": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/offline-dictation-speed/", "image": "https://asfandkhan8585-cpu.github.io/omilia-website/og.png", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "en", "author": {"@type": "Organization", "name": "Omilia", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/"}, "publisher": {"@type": "Organization", "@id": "https://asfandkhan8585-cpu.github.io/omilia-website/#org", "name": "Omilia", "url": "https://asfandkhan8585-cpu.github.io/omilia-website/", "logo": "https://asfandkhan8585-cpu.github.io/omilia-website/apple-touch-icon.png", "sameAs": ["https://github.com/asfandkhan8585-cpu/omilia"]}, "isPartOf": {"@type": "Blog", "@id": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/#blog"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/"}, {"@type": "ListItem", "position": 3, "name": "How fast is Omilia? Text in under half a second", "item": "https://asfandkhan8585-cpu.github.io/omilia-website/blog/offline-dictation-speed/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast is Omilia?", "acceptedAnswer": {"@type": "Answer", "text": "About 0.5 s from key release to final text with Parakeet V3 on a laptop CPU."}}, {"@type": "Question", "name": "Do I need a graphics card?", "acceptedAnswer": {"@type": "Answer", "text": "No. Recommended models run 13–50× real time on CPU alone."}}, {"@type": "Question", "name": "Is offline dictation slower than cloud?", "acceptedAnswer": {"@type": "Answer", "text": "No. No upload, no server queue. Speed depends only on your PC."}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <nav class="nav-in" aria-label="Main">
+      <a class="brand" href="../../" aria-label="Omilia home">
+        <svg class="brand-ring" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="64" rx="28" ry="36"/></svg>
+        <span>Omilia</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../blog/" aria-current="page">Blog</a></li>
+        <li><a href="../../manual/">Manual</a></li>
+        <li><a class="nav-gh" href="https://github.com/asfandkhan8585-cpu/omilia">GitHub</a></li>
+        <li><a class="nav-cta" href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="progress" aria-hidden="true"></div>
+
+  <main id="main">
+    <article>
+      <header class="article-head">
+        <ol class="crumbs">
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../blog/">Blog</a></li>
+          <li aria-current="page">Speed</li>
+        </ol>
+        <h1 data-split>How fast is Omilia? <em>Text in under half a second.</em></h1>
+        <p class="lede">Release the key. Text appears. No server, no GPU.</p>
+        <p class="byline"><span>By the Omilia team</span><time datetime="2026-12-10">December 10, 2026</time><span>3 min read</span></p>
+      </header>
+
+      <div class="prose">
+      <ul class="key-points">
+        <li><strong>~0.5 s</strong> key release → final text (60 s take)</li>
+        <li><strong>13.7×</strong> real time, CPU only (Parakeet V3)</li>
+        <li><strong>Decodes while you talk</strong>: little left at the end</li>
+      </ul>
+
+      <h2 id="measurements">Release-to-text timings</h2>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Recording</th><th scope="col">Before</th><th scope="col" class="us">Now</th></tr></thead>
+<tbody>
+<tr><th scope="row">Noisy, 60 s</th><td>8.6 s</td><td class="us">0.48–0.50 s</td></tr>
+<tr><th scope="row">Noisy, 30 s</th><td>0.79 s</td><td class="us">0.49 s</td></tr>
+<tr><th scope="row">Real voice, 3.7 s</th><td>0.52 s</td><td class="us">0.32–0.34 s</td></tr>
+<tr><th scope="row">Real voice, 2.8–29 s</th><td>0.16–0.56 s</td><td class="us">0.02–0.41 s</td></tr>
+<tr><th scope="row">Clean, 5–60 s</th><td>17–25 ms</td><td class="us">18–22 ms</td></tr>
+</tbody></table></div>
+      <ul>
+        <li>Parakeet V3, laptop CPU, recordings played in real time</li>
+        <li>Paste adds ~0.1 s safety delay</li>
+        <li>Same accuracy as before; one real clip went from 14 errors to 9</li>
+      </ul>
+
+      <h2 id="why-fast">Why it's fast</h2>
+      <h3>Decodes while you talk</h3>
+      <ul>
+        <li>Speech processed in pieces as you speak</li>
+        <li>Powers the live preview too</li>
+        <li>Only the last second left at release</li>
+      </ul>
+      <h3>Cuts at natural pauses</h3>
+      <ul>
+        <li>Pause of 320&nbsp;ms+ ends a piece</li>
+        <li>Fast talkers: shorter gaps accepted after 8 s</li>
+        <li>67 s non-stop take: 1.8 s → ~0.5 s</li>
+      </ul>
+      <h3>Checkpoints, not restarts</h3>
+      <ul>
+        <li>Each clean cut saves a checkpoint</li>
+        <li>Problem? Re-decode only after the last one</li>
+        <li>Forced-failure test: 4.0 s instead of 8.6 s</li>
+      </ul>
+      <h3>No network</h3>
+      <ul>
+        <li>No upload</li>
+        <li>No server queue</li>
+        <li>Model already in memory</li>
+      </ul>
+
+      <h2 id="first-word">Your first word, kept</h2>
+      <ul>
+        <li>Last 1 s of mic audio held in memory (never saved)</li>
+        <li>150&nbsp;ms before the key press included</li>
+        <li><strong>Always-On Microphone</strong>: zero start-up wait</li>
+      </ul>
+
+      <h2 id="models">Speed by model</h2>
+      <div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Model</th><th scope="col">CPU only</th><th scope="col">With GPU</th><th scope="col">Size</th></tr></thead>
+<tbody>
+<tr><th scope="row">Parakeet TDT 0.6B v3 <em>(default)</em></th><td>13.7×</td><td>25.1×</td><td>739 MB</td></tr>
+<tr><th scope="row">Parakeet Unified English</th><td>14.0×</td><td>25.3×</td><td>731 MB</td></tr>
+<tr><th scope="row">Parakeet TDT-CTC 110M</th><td>50.0×</td><td>76.5×</td><td>135 MB</td></tr>
+<tr><th scope="row">Canary 180M Flash</th><td>21.7×</td><td>33.1×</td><td>218 MB</td></tr>
+<tr><th scope="row">Canary 1B v2</th><td>8.3×</td><td>14.1×</td><td>1.1 GB</td></tr>
+<tr><th scope="row">Qwen3-ASR 0.6B</th><td>5.3×</td><td>9.7×</td><td>850 MB</td></tr>
+<tr><th scope="row">Whisper Small</th><td>5.9×</td><td>11.7×</td><td>269 MB</td></tr>
+<tr><th scope="row">Whisper Medium</th><td>1.9×</td><td>4.1×</td><td>831 MB</td></tr>
+<tr><th scope="row">Whisper Large v3 Turbo</th><td>1.4×</td><td>3.1×</td><td>886 MB</td></tr>
+<tr><th scope="row">Whisper Large v3</th><td>0.97×</td><td>2.0×</td><td>1.7 GB</td></tr>
+</tbody></table></div>
+      <ul>
+        <li>AMD Ryzen 4750U laptop · GPU via Vulkan</li>
+        <li>Well above 1× feels instant</li>
+        <li>Near 1× means waiting after long takes</li>
+      </ul>
+      <p class="callout"><strong>Qwen3-ASR:</strong> transcribes after release, ~1× real time on CPU. Worth it for Asian languages.</p>
+
+      <h2 id="faster">Make it faster</h2>
+      <ol class="steps">
+        <li>Use <strong>Parakeet V3</strong> or <strong>Parakeet Unified English</strong></li>
+        <li>Older PC: <strong>Parakeet 110M</strong> or <strong>Canary 180M Flash</strong></li>
+        <li>First word cut off: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd> → Debug → <strong>Always-On Microphone</strong></li>
+        <li>Keep the target app focused until text appears</li>
+      </ol>
+
+      <h2 id="limits">Limits</h2>
+      <ul>
+        <li>Measured with recorded audio, not a live mic</li>
+        <li>Model speeds from one laptop</li>
+        <li>Your mic, CPU and load will vary</li>
+      </ul>
+
+      <h2 id="faq">Quick answers</h2>
+      <h3>How fast is Omilia?</h3>
+      <p>About 0.5 s from key release to final text with Parakeet V3 on a laptop CPU.</p>
+      <h3>Do I need a graphics card?</h3>
+      <p>No. Recommended models run 13–50× real time on CPU alone.</p>
+      <h3>Is offline dictation slower than cloud?</h3>
+      <p>No. No upload, no server queue. Speed depends only on your PC.</p>
+
+      <aside class="end-cta" aria-label="Download Omilia">
+        <h2>Try it on your own voice.</h2>
+        <p>Free · Windows 10 and 11 · Works offline</p>
+        <a class="download download-light" href="https://github.com/asfandkhan8585-cpu/omilia/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>Download for Windows</a>
+      </aside>
+      </div>
+    </article>
+
+    <section class="related" aria-labelledby="more-title">
+      <h2 id="more-title">Keep reading</h2>
+      <ul class="posts">
+        <li data-reveal>
+          <article class="post-card">
+            <span class="tag">Comparison</span>
+            <h3><a href="../../blog/omilia-vs-wispr-flow/">Omilia vs Wispr Flow: a free, offline alternative</a></h3>
+            <p>Price, privacy, offline use, speed, accuracy. Plus other transcription tools.</p>
+            <span class="meta"><time datetime="2026-12-10">December 10, 2026</time></span>
+          </article>
+        </li>
+        <li data-reveal>
+          <article class="post-card">
+            <span class="tag">Accuracy</span>
+            <h3><a href="../../blog/speech-to-text-accuracy-benchmarks/">How accurate is Omilia? Speech model benchmarks</a></h3>
+            <p>Word error rates for Parakeet, Whisper, Canary and Qwen3-ASR.</p>
+            <span class="meta"><time datetime="2026-12-10">December 10, 2026</time></span>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <a href="../../blog/">Blog</a>
+      <a href="../../manual/">Instruction manual</a>
+      <a href="../../blog/omilia-vs-wispr-flow/">Omilia vs Wispr Flow</a>
+      <a href="https://github.com/asfandkhan8585-cpu/omilia">Source on GitHub</a>
+      <a href="https://github.com/asfandkhan8585-cpu/omilia/blob/main/LICENSE">MIT License</a>
+      <span>© 2026 Omilia</span>
+    </div>
+    <div class="wordmark" aria-hidden="true">
+      <svg class="wordmark-o" viewBox="0 0 76 100"><ellipse cx="38" cy="50" rx="27" ry="39"/></svg><span>milia</span>
+    </div>
+  </footer>
+
+  <script src="../../site.js" defer></script>
+</body>
+</html>

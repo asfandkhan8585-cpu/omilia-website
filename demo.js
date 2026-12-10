@@ -334,33 +334,4 @@
     setActive(0, false);
     whenVisible(app, start, stop, finished);
   })();
-
-  /* ------------------------------------------------------------------ */
-  /* 3. Sections rise into view as you scroll                            */
-  /* ------------------------------------------------------------------ */
-  (function () {
-    if (still.matches || !("IntersectionObserver" in window)) return;
-    var els = document.querySelectorAll(
-      "main h2, .demo, .row, .feature, .faq-list details, .cta .download"
-    );
-    var io = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (e) {
-          if (!e.isIntersecting) return;
-          e.target.classList.add("is-in");
-          io.unobserve(e.target);
-        });
-      },
-      { rootMargin: "0px 0px -8% 0px" }
-    );
-    els.forEach(function (el) {
-      // stagger siblings: grid cards by column, FAQ rows one after another
-      var i = Array.prototype.indexOf.call(el.parentNode.children, el);
-      if (el.matches(".feature")) el.style.setProperty("--d", (i % 3) * 90 + "ms");
-      if (el.matches(".faq-list details")) el.style.setProperty("--d", Math.min(i, 6) * 60 + "ms");
-      el.classList.add("reveal");
-      io.observe(el);
-    });
-    document.documentElement.classList.add("reveal-on");
-  })();
 })();
